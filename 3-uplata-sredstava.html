@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>PortfolioIS – Uplata sredstava</title>
+</head>
+<body>
+<h1>PortfolioIS</h1>
+<form action="#" method="get">
+<p>Klijent: Jelena Marković, investicioni račun br. 1050-0042381
+<button type="submit" formaction="3-uplata-sredstava.html">Uplata sredstava</button>
+<button type="submit" formaction="4-novi-nalog.html">Novi nalog</button>
+<button type="submit" formaction="1-prijava.html">Odjava</button></p>
+</form>
+<h2>Uplata sredstava</h2>
+<table border="1">
+<caption>Novčani račun</caption>
+<tr><th>Stanje</th><th>Rezervisano</th><th>Raspoloživo</th></tr>
+<tr><td>125.400,00 RSD</td><td>41.406,00 RSD</td><td>83.994,00 RSD</td></tr>
+</table>
+<form action="#" method="post">
+<fieldset>
+<legend>Nova uplata</legend>
+<p><label for="iznos">Iznos uplate (RSD)</label> <input type="number" id="iznos" name="iznos" min="1000" step="0.01" value="50000" required></p>
+<p>Najmanji iznos uplate je 1.000 RSD.</p>
+<p><button type="submit">Potvrdi uplatu</button></p>
+</fieldset>
+</form>
+<form action="#" method="post">
+<fieldset>
+<legend>Instrukcije za plaćanje</legend>
+<p>Uplata je kreirana sa statusom „Na čekanju“. Skenirajte IPS QR kod u aplikaciji svoje banke ili unesite podatke ručno.</p>
+<fieldset>
+<legend>IPS QR kod</legend>
+<p>Ovde sistem prikazuje IPS QR kod sa podacima iz tabele ispod.</p>
+</fieldset>
+<table border="1">
+<tr><td>Primalac</td><td>PortfolioIS a.d., Beograd</td></tr>
+<tr><td>Račun primaoca</td><td>123-0000000000000-01</td></tr>
+<tr><td>Iznos</td><td>50.000,00 RSD</td></tr>
+<tr><td>Poziv na broj</td><td>97 4210500000421</td></tr>
+<tr><td>Svrha uplate</td><td>Uplata na investicioni račun</td></tr>
+<tr><td>Datum kreiranja</td><td>19.12.2026.</td></tr>
+<tr><td>Status</td><td>Na čekanju</td></tr>
+</table>
+<p>Ako novac ne stigne u roku od tri radna dana, uplata dobija status „Istekla“.</p>
+<p><button type="submit">Otkaži uplatu</button></p>
+</fieldset>
+</form>
+<h3>Moje uplate</h3>
+<table border="1">
+<tr><th>Datum kreiranja</th><th>Iznos</th><th>Poziv na broj</th><th>Status</th></tr>
+<tr><td>19.12.2026.</td><td>50.000,00 RSD</td><td>97 4210500000421</td><td>Na čekanju</td></tr>
+<tr><td>02.12.2026.</td><td>100.000,00 RSD</td><td>97 4210500000398</td><td>Proknjižena</td></tr>
+<tr><td>20.11.2026.</td><td>20.000,00 RSD</td><td>97 4210500000375</td><td>Istekla</td></tr>
+<tr><td>15.11.2026.</td><td>5.000,00 RSD</td><td>97 4210500000352</td><td>Otkazana</td></tr>
+</table>
+</body>
+</html>

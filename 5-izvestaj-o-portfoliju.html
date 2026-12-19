@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>PortfolioIS – Generisanje izveštaja o portfoliju</title>
+</head>
+<body>
+<h1>PortfolioIS – portal zaposlenih</h1>
+<form action="#" method="get">
+<p>Portfolio menadžer: Nikola Ilić
+<button type="submit" formaction="5-izvestaj-o-portfoliju.html">Izveštaji</button>
+<button type="submit" formaction="5-izvestaj-o-portfoliju.html">Novi izveštaj</button>
+<button type="submit" formaction="1-prijava.html">Odjava</button></p>
+</form>
+<h2>Novi izveštaj o portfoliju</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Parametri izveštaja</legend>
+<table>
+<tr><td><label for="klijent">Klijent</label></td><td><select id="klijent" name="klijent">
+<option selected>Jelena Marković – račun 1050-0042381</option>
+<option>Petar Đorđević – račun 1050-0039917</option>
+<option>Ana Simić – račun 1050-0041206</option>
+</select></td></tr>
+<tr><td><label for="periodOd">Period od</label></td><td><input type="date" id="periodOd" name="periodOd" value="2026-07-01" required></td></tr>
+<tr><td><label for="periodDo">Period do</label></td><td><input type="date" id="periodDo" name="periodDo" value="2026-09-30" required></td></tr>
+<tr><td><label for="komentar">Komentar o tržišnim kretanjima</label></td><td><textarea id="komentar" name="komentar" rows="4" cols="50">Domaće akcije su u trećem kvartalu porasle, a prinosi na državne obveznice su ostali stabilni. Struktura portfolija je u skladu sa umerenim profilom.</textarea></td></tr>
+</table>
+<p><button type="submit" name="akcija" value="generisi">Generiši</button></p>
+</fieldset>
+<fieldset>
+<legend>Pregled izveštaja (status: Nacrt)</legend>
+<table border="1">
+<tr><td>Klijent</td><td>Jelena Marković, račun 1050-0042381</td></tr>
+<tr><td>Izveštajni period</td><td>01.07.2026. – 30.09.2026.</td></tr>
+<tr><td>Vrednost portfolija na početku perioda</td><td>812.300,00 RSD</td></tr>
+<tr><td>Vrednost portfolija na kraju perioda</td><td>856.940,00 RSD</td></tr>
+<tr><td>Prinos za period</td><td>5,50%</td></tr>
+<tr><td>PDF dokument</td><td>izvestaj-2026-Q3-1050-0042381.pdf</td></tr>
+</table>
+<h3>Struktura ulaganja</h3>
+<table border="1">
+<tr><th>Klasa imovine</th><th>Udeo</th></tr>
+<tr><td>Akcije</td><td>48%</td></tr>
+<tr><td>Obveznice</td><td>32%</td></tr>
+<tr><td>Investicioni fondovi</td><td>15%</td></tr>
+<tr><td>Novac</td><td>5%</td></tr>
+</table>
+<h3>Pozicije na kraju perioda</h3>
+<table border="1">
+<tr><th>Hartija</th><th>Količina</th><th>Prosečna nabavna cena</th><th>Vrednost</th></tr>
+<tr><td>ENGT – Energoteh a.d.</td><td>160</td><td>1.180,00 RSD</td><td>198.400,00 RSD</td></tr>
+<tr><td>DRVK – Drvokombinat a.d.</td><td>480</td><td>395,00 RSD</td><td>212.900,00 RSD</td></tr>
+<tr><td>OBRS30 – državna obveznica 2030</td><td>25</td><td>10.420,00 RSD</td><td>274.220,00 RSD</td></tr>
+<tr><td>FNDU – fond umerenog rasta</td><td>1.150</td><td>110,00 RSD</td><td>128.570,00 RSD</td></tr>
+</table>
+<p><button type="submit" name="akcija" value="objavi">Objavi izveštaj</button> <button type="submit" name="akcija" value="izmeni">Izmeni</button></p>
+</fieldset>
+</form>
+</body>
+</html>

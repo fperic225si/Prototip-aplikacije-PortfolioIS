@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>PortfolioIS – Novi nalog za trgovanje</title>
+</head>
+<body>
+<h1>PortfolioIS</h1>
+<form action="#" method="get">
+<p>Klijent: Jelena Marković, investicioni račun br. 1050-0042381, profil: Umeren
+<button type="submit" formaction="3-uplata-sredstava.html">Uplata sredstava</button>
+<button type="submit" formaction="4-novi-nalog.html">Novi nalog</button>
+<button type="submit" formaction="1-prijava.html">Odjava</button></p>
+</form>
+<h2>Novi nalog za trgovanje</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Hartija od vrednosti</legend>
+<p><label for="oznaka">Oznaka ili naziv</label> <input type="search" id="oznaka" name="oznaka" value="ENGT"> <button type="submit" name="akcija" value="pronadji">Pronađi</button></p>
+<table border="1">
+<tr><th>Oznaka</th><th>Naziv</th><th>Nivo rizika</th><th>Poslednja cena</th></tr>
+<tr><td>ENGT</td><td>Energoteh a.d.</td><td>5 od 7</td><td>1.240,00 RSD</td></tr>
+</table>
+</fieldset>
+<fieldset>
+<legend>Parametri naloga</legend>
+<table>
+<tr><td>Smer</td><td>
+<input type="radio" id="kupovina" name="smer" value="kupovina" checked> <label for="kupovina">Kupovina</label>
+<input type="radio" id="prodaja" name="smer" value="prodaja"> <label for="prodaja">Prodaja</label>
+</td></tr>
+<tr><td><label for="kolicina">Količina</label></td><td><input type="number" id="kolicina" name="kolicina" min="1" value="40" required></td></tr>
+<tr><td><label for="tip">Tip naloga</label></td><td><select id="tip" name="tip">
+<option value="trzisni">Tržišni</option>
+<option value="limitirani" selected>Limitirani</option>
+</select></td></tr>
+<tr><td><label for="limitCena">Limit cena (RSD)</label></td><td><input type="number" id="limitCena" name="limitCena" min="0" step="0.01" value="1235.00"></td></tr>
+</table>
+<p><button type="submit" name="akcija" value="izracunaj">Izračunaj vrednost</button></p>
+</fieldset>
+<fieldset>
+<legend>Rekapitulacija</legend>
+<table border="1">
+<tr><td>Procenjena vrednost naloga</td><td>49.400,00 RSD</td></tr>
+<tr><td>Provizija (0,5%)</td><td>247,00 RSD</td></tr>
+<tr><td>Ukupno</td><td>49.647,00 RSD</td></tr>
+<tr><td>Raspoloživo na novčanom računu</td><td>83.994,00 RSD</td></tr>
+</table>
+<p><button type="submit" name="akcija" value="potvrdi">Potvrdi nalog</button></p>
+</fieldset>
+<fieldset>
+<legend>Upozorenje o primerenosti</legend>
+<p>Hartija ENGT ima nivo rizika 5, a vaš investicioni profil je Umeren (najviše nivo 4). Ulaganje nije primereno vašem profilu.</p>
+<p><input type="checkbox" id="potvrdjenRizik" name="potvrdjenRizik" required> <label for="potvrdjenRizik">Upoznat sam sa rizikom i nalog zadajem na sopstvenu odgovornost</label></p>
+<p><button type="submit" name="akcija" value="posalji">Potvrdi i pošalji nalog</button> <button type="submit" name="akcija" value="odustani">Odustani</button></p>
+</fieldset>
+</form>
+<h3>Moji nalozi</h3>
+<table border="1">
+<tr><th>Datum</th><th>Hartija</th><th>Smer</th><th>Količina</th><th>Tip</th><th>Limit cena</th><th>Status</th></tr>
+<tr><td>18.12.2026.</td><td>DRVK</td><td>Kupovina</td><td>100</td><td>Limitirani</td><td>412,00 RSD</td><td>Aktivan</td></tr>
+<tr><td>10.12.2026.</td><td>OBRS30</td><td>Kupovina</td><td>5</td><td>Tržišni</td><td>–</td><td>Izvršen</td></tr>
+<tr><td>05.12.2026.</td><td>DRVK</td><td>Prodaja</td><td>20</td><td>Limitirani</td><td>520,00 RSD</td><td>Odbijen</td></tr>
+</table>
+</body>
+</html>

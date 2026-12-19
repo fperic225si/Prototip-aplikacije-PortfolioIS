@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>PortfolioIS – Otvaranje investicionog računa</title>
+</head>
+<body>
+<h1>PortfolioIS</h1>
+<h2>Otvaranje investicionog računa</h2>
+<p>Popunite tri koraka. Zahtev proverava služba za usklađenost, a o odluci ćete dobiti e-poruku.</p>
+<form action="#" method="post">
+<fieldset>
+<legend>1. Lični i kontakt podaci</legend>
+<table>
+<tr><td><label for="ime">Ime</label></td><td><input type="text" id="ime" name="ime" value="Jelena" required></td></tr>
+<tr><td><label for="prezime">Prezime</label></td><td><input type="text" id="prezime" name="prezime" value="Marković" required></td></tr>
+<tr><td><label for="jmbg">JMBG</label></td><td><input type="text" id="jmbg" name="jmbg" inputmode="numeric" pattern="[0-9]{13}" maxlength="13" placeholder="13 cifara" required></td></tr>
+<tr><td><label for="adresa">Adresa</label></td><td><input type="text" id="adresa" name="adresa" size="35" value="Bulevar oslobođenja 12, Novi Sad" required></td></tr>
+<tr><td><label for="email">E-adresa</label></td><td><input type="email" id="email" name="email" size="35" value="jelena.markovic@primer.rs" required></td></tr>
+<tr><td><label for="telefon">Telefon</label></td><td><input type="tel" id="telefon" name="telefon" value="064 123 4567" required></td></tr>
+<tr><td><label for="lozinka">Lozinka</label></td><td><input type="password" id="lozinka" name="lozinka" required></td></tr>
+<tr><td><label for="lozinka2">Ponovljena lozinka</label></td><td><input type="password" id="lozinka2" name="lozinka2" required></td></tr>
+</table>
+<p><input type="checkbox" id="uslovi" name="uslovi" required> <label for="uslovi">Prihvatam opšte uslove poslovanja</label></p>
+<p><button type="submit" name="korak" value="1">Dalje</button></p>
+</fieldset>
+<fieldset>
+<legend>2. Upitnik o investicionom profilu</legend>
+<table>
+<tr><td><label for="znanje">Investiciono znanje</label></td><td><select id="znanje" name="znanje">
+<option>Nemam iskustva sa ulaganjem</option>
+<option selected>Osnovno znanje (fondovi, obveznice)</option>
+<option>Napredno znanje (akcije, ETF)</option>
+</select></td></tr>
+<tr><td><label for="cilj">Cilj ulaganja</label></td><td><select id="cilj" name="cilj">
+<option>Očuvanje vrednosti</option>
+<option selected>Rast uz umeren rizik</option>
+<option>Visok rast uz visok rizik</option>
+</select></td></tr>
+<tr><td>Spremnost na rizik</td><td>
+<input type="radio" id="rizik1" name="rizik" value="niska"> <label for="rizik1">Niska</label>
+<input type="radio" id="rizik2" name="rizik" value="srednja" checked> <label for="rizik2">Srednja</label>
+<input type="radio" id="rizik3" name="rizik" value="visoka"> <label for="rizik3">Visoka</label>
+</td></tr>
+</table>
+<p><button type="submit" name="korak" value="2">Izračunaj profil</button></p>
+<h3>Vaš investicioni profil: Umeren</h3>
+</fieldset>
+<fieldset>
+<legend>3. Lična karta</legend>
+<table>
+<tr><td><label for="licnaKarta">Fotografija lične karte</label></td><td><input type="file" id="licnaKarta" name="licnaKarta" accept="image/*" required></td></tr>
+</table>
+<p><button type="submit" name="korak" value="3">Podnesi zahtev</button></p>
+<p>Posle podnošenja zahtev dobija status „Na proveri“.</p>
+</fieldset>
+</form>
+</body>
+</html>
